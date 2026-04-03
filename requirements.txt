@@ -1,0 +1,21 @@
+# Statistical Arbitrage Trading System Requirements
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.23.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For YAML configuration
+pyyaml>=6.0
+
+# Optional: For live trading (install from FXCM website)
+# forexconnect>=1.0.0
+
+# Development
+pytest>=7.0.0
+black>=22.0.0
+flake8>=6.0.0
